@@ -1,4 +1,4 @@
-# -Equal-Sum-Grid-Partition-I
+# Equal-Sum-Grid-Partition-I
 
 You are given an m x n matrix grid of positive integers. Your task is to determine if it is possible to make either one horizontal or one vertical cut on the grid such that:
 
